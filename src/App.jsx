@@ -204,7 +204,7 @@ function App() {
         <div className="container">
           <a className="navbar-brand" href="#">
             <Film size={28} className="me-2" />
-            <span className="brand-text">Marcus Reed</span>
+            <span className="brand-text">Abdullah Sardar</span>
           </a>
           <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
             <span className="navbar-toggler-icon"></span>
